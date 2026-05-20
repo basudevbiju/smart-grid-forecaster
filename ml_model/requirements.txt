@@ -1,0 +1,5 @@
+pandas
+psycopg2-binary
+xgboost
+scikit-learn
+python-dotenv
